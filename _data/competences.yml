@@ -1,0 +1,51 @@
+- code: ARG219_3
+  title: Diseño de productos gráficos
+  priority: primary
+  units:
+    - code: UC0696_3
+      title: Desarrollar proyectos de productos gráficos
+    - code: UC0697_3
+      title: Tratar imágenes y crear elementos gráficos con los parámetros de gestión del color adecuados
+    - code: UC0698_3
+      title: Componer elementos gráficos, imágenes y textos según la teoría de la arquitectura tipográfica y la maquetación
+    - code: UC0699_3
+      title: Preparar y verificar artes finales para su distribución
+
+- code: ARG730_3
+  title: Diseño de interfaces gráficas, interacción y experiencia de usuario en dispositivos digitales
+  priority: primary
+  units:
+    - code: UC2446_3
+      title: Elaborar estructuras de contenidos en sistemas gráficos de interacción
+    - code: UC2447_3
+      title: Elaborar componentes de sistemas gráficos de interacción
+    - code: UC2448_3
+      title: Elaborar prototipos de sistemas gráficos de interacción
+    - code: UC2449_3
+      title: Evaluar sistemas gráficos de interacción
+
+- code: IMS295_3
+  title: Desarrollo de productos audiovisuales multimedia interactivos
+  priority: secondary
+  units:
+    - code: UC0943_3
+      title: Definir proyectos audiovisuales multimedia interactivos
+    - code: UC0944_3
+      title: Generar y adaptar los contenidos audiovisuales multimedia propios y externos
+    - code: UC0945_3
+      title: Integrar los elementos y las fuentes mediante herramientas de autor y de edición
+    - code: UC0946_3
+      title: Realizar los procesos de evaluación del prototipo, control de calidad y documentación del producto audiovisual multimedia interactivo
+
+- code: COM707_3
+  title: Dinamización de redes sociales y estrategia de contenidos digitales
+  priority: secondary
+  units:
+    - code: UC2380_3
+      title: Gestionar una estrategia de contenido digital
+    - code: UC2381_3
+      title: Gestionar la estrategia de comunicación basada en redes sociales
+    - code: UC2382_3
+      title: Redactar los contenidos de los canales digitales
+    - code: UC9999_3
+      title: Comunicarse en lengua inglesa con un nivel de usuario independiente (B1), según el Marco Común Europeo de Referencia para las Lenguas, en el ámbito profesional

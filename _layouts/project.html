@@ -1,0 +1,103 @@
+---
+layout: default
+---
+<article class="case">
+  <p class="case-kicker">{{ page.company }} · {{ page.year }} · {{ page.role }}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+  {% if page.ucs %}
+    <ul class="uc-tags" aria-label="Unidades de competencia">
+      {% for uc in page.ucs %}
+        <li>{{ uc }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  <section>
+    <h2>Brief / Encargo</h2>
+    <div class="prose">
+      {% if page.brief %}{{ page.brief | markdownify }}{% else %}<p>Content coming.</p>{% endif %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Role</h2>
+    <div class="prose">
+      {% if page.role_detail %}{{ page.role_detail | markdownify }}{% else %}<p>Content coming.</p>{% endif %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Process / Proceso</h2>
+    <div class="prose">
+      {% if page.process %}{{ page.process | markdownify }}{% else %}<p>Content coming.</p>{% endif %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Tools</h2>
+    {% if page.tools %}
+      <ul class="skills">
+        {% for tool in page.tools %}
+          <li>{{ tool }}</li>
+        {% endfor %}
+      </ul>
+      {% if page.tools_note %}<p class="lede">{{ page.tools_note }}</p>{% endif %}
+    {% else %}
+      <p>Content coming.</p>
+    {% endif %}
+  </section>
+
+  <section>
+    <h2>Output / Resultado</h2>
+    {% if page.output_note %}<div class="prose">{{ page.output_note | markdownify }}</div>{% endif %}
+    <div class="gallery">
+      {% assign current_client = "" %}
+      {% for item in page.gallery %}
+        {% assign client = item.client | default: "" %}
+        {% if client != current_client %}
+          {% if client != "" %}<h3 class="client-name">{{ client }}</h3>{% endif %}
+          {% assign current_client = client %}
+        {% endif %}
+        <figure class="gallery-item">
+          {% if item.kind == "video" and item.src != "" %}
+            {% include embed.html mp4=item.src poster=item.poster title=item.alt %}
+          {% elsif item.src != "" %}
+            <img src="{{ item.src | relative_url }}" alt="{{ item.alt }}">
+          {% else %}
+            <div class="media-slot" role="img" aria-label="{{ item.alt | default: 'Content coming' }}">
+              <p>Content coming</p>
+            </div>
+          {% endif %}
+          {% if item.caption %}<figcaption>{{ item.caption }}</figcaption>{% endif %}
+        </figure>
+      {% else %}
+        <div class="media-slot"><p>Content coming</p></div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Results / Resultados</h2>
+    <div class="prose">
+      {% if page.results %}{{ page.results | markdownify }}{% else %}<p>Content coming.</p>{% endif %}
+    </div>
+  </section>
+
+  <section lang="es">
+    <h2>Evidencia para acreditación</h2>
+    <div class="prose">
+      {% if page.evidencia %}{{ page.evidencia | markdownify }}{% else %}<p>Pendiente.</p>{% endif %}
+    </div>
+  </section>
+
+  {% if page.sources %}
+    <p class="sources">Previously published on <a href="https://ivanhurtadosk.wixsite.com/my-site">ivanhurtadosk.wixsite.com/my-site</a>:
+      {% for source in page.sources %}
+        <a href="{{ source.url }}">{{ source.label }}</a>{% unless forloop.last %}, {% endunless %}
+      {% endfor %}.
+    </p>
+  {% endif %}
+
+  {{ content }}
+</article>

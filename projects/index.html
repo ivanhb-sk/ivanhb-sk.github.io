@@ -1,0 +1,15 @@
+---
+layout: default
+title: Work
+description: Case studies by Ivan Hurtado Barón. Amazon campaign and Fire device work, and British Airways stubs.
+---
+<header class="page-intro">
+  <h1 class="page-title">Work</h1>
+  <p class="lede">Amazon examples are the pieces published on the previous portfolio, grouped by client. British Airways studies are in progress.</p>
+</header>
+<div class="project-grid">
+  {% assign projects = site.projects | sort: "order" %}
+  {% for project in projects %}
+    {% include project-card.html project=project %}
+  {% endfor %}
+</div>

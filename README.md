@@ -1,36 +1,44 @@
-# ivanhurba.github.io
+# ivanhb-sk.github.io
 
-Personal portfolio site built with Jekyll and hosted on GitHub Pages.
+Portfolio of Ivan Hurtado Barón. Jekyll 4.3 site, deployed to GitHub Pages from [`.github/workflows/jekyll.yml`](.github/workflows/jekyll.yml).
+
+Live URL: [https://ivanhb-sk.github.io](https://ivanhb-sk.github.io)
+
+In the repository **Settings → Pages**, set the source to **GitHub Actions** only. The last push also triggered GitHub’s legacy “pages build and deployment”. This repo does not change that setting.
 
 ## Local preview
 
-Requires Ruby and Bundler:
+Ruby and Bundler:
 
 ```bash
 bundle install
+bundle exec jekyll build
 bundle exec jekyll serve
 ```
 
 Open [http://localhost:4000](http://localhost:4000).
 
-## Deploy to GitHub Pages
+## Pages
 
-1. Create a repository named `ivanhurba.github.io` on GitHub.
-2. Push this repo to the `main` branch:
+- `/` — home
+- `/projects/` — case studies
+- `/projects/:name/` — one case study, from `_projects`
+- `/motion/` — reel and clips
+- `/experience/` — roles, education, CV placeholder
+- `/es/acreditacion/` — Spanish accreditation map
 
-```bash
-git remote add origin git@github.com:ivanhurba/ivanhurba.github.io.git
-git push -u origin main
-```
+## Adding a case study
 
-3. In the repo **Settings → Pages**, set source to **Deploy from branch** → `main` → `/ (root)`.
+Add a Markdown file in `_projects`. The layout `_layouts/project.html` reads the front matter: title, company, year, role, `featured`, `order`, `ucs`, tools, and the sections Brief, Role, Process, Output, Results, and Evidencia. Set `featured: true` to show it on the home page.
 
-GitHub builds Jekyll automatically — no separate build step needed.
+Tag units with their official codes (`UC0696_3`, and so on). `/es/acreditacion/` lists every unit and links the projects that carry that code. A unit with no project stays as “pendiente”.
 
-## Adding projects
+Gallery items live in `gallery:`. Use `kind: image` or `kind: video`, a `src`, and `alt`. Leave `src` empty to show a “Content coming” slot. Video items accept an mp4. The Motion page also accepts a YouTube or Vimeo id in `_data/clips.yml`.
 
-Edit `projects.md` and duplicate a `.project-card` block for each project. Put images in `assets/images/` and reference them in markdown:
+## CV
 
-```markdown
-![Alt text](/assets/images/my-project.png)
-```
+Do not commit a CV that still has placeholder contact fields. When a public PDF is ready, add it at `assets/downloads/ivan-hurtado-cv.pdf` and point the Download CV button on `/experience/` at that file.
+
+## Amazon files
+
+Images and videos under `assets/images/amazon/` and `assets/video/amazon/` come from the previous public portfolio at [ivanhurtadosk.wixsite.com/my-site](https://ivanhurtadosk.wixsite.com/my-site). The homepage loop is `assets/video/reel/hero.mp4`, converted from the Wix hero GIF.

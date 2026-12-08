@@ -1,17 +1,31 @@
-title: Ivan Hurtado
-description: Visual & Motion Designer — pixels with purpose.
-url: "https://ivanhurba.github.io"
+title: Ivan Hurtado Barón
+description: Visual & Motion Designer. Pixels with purpose.
+url: "https://ivanhb-sk.github.io"
 baseurl: ""
+lang: en
 
 markdown: kramdown
 permalink: pretty
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - vendor
 
 author:
-  name: Ivan Hurtado.
-  location: Slovakia
+  name: Ivan Hurtado Barón
+  location: Bratislava, Slovakia
   linkedin: https://www.linkedin.com/in/ivanhurba/

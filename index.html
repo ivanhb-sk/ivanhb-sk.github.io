@@ -1,0 +1,96 @@
+---
+layout: default
+description: Visual & Motion Designer. Pixels with purpose.
+---
+<section class="hero">
+  <h1>Visual &amp; Motion Designer. Pixels with purpose.</h1>
+  <p class="lede">Visual and motion designer with B2B communications experience at British Airways and Amazon. Bratislava. Native Spanish, professional English.</p>
+  <div class="actions">
+    <a class="btn" href="{{ '/projects/' | relative_url }}">Work</a>
+    <a class="btn" href="{{ '/experience/#cv' | relative_url }}">CV</a>
+    <a class="btn" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+  <figure class="reel">
+    <div class="reel-frame">
+      <img class="reel-poster" src="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}" alt="Illustrated loop of a designer working at a desk. The motion plays on larger screens.">
+      <video class="reel-video" muted loop playsinline autoplay poster="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}">
+        <source src="{{ '/assets/video/reel/hero.mp4' | relative_url }}" type="video/mp4">
+      </video>
+    </div>
+    <figcaption>Loop from the previous portfolio. On a phone, and when reduced motion is on, it stays as a still. Amazon motion is on the <a href="{{ '/motion/' | relative_url }}">Motion</a> page.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Selected work</h2>
+  <div class="project-grid cols-3">
+    {% assign featured = site.projects | where: "featured", true | sort: "order" %}
+    {% for project in featured %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>About</h2>
+  <div class="about-grid">
+    <figure class="portrait">
+      <img src="{{ '/assets/images/portrait.jpg' | relative_url }}" width="500" height="667" alt="Illustrated portrait of Ivan Hurtado Barón, published on his previous portfolio.">
+    </figure>
+    <div>
+      <p>Ivan is a Spanish graphic designer who moved to Slovakia. He is based in Bratislava and works in English every day. He comes from a family of photographers and studied at the Escuela Universitaria TAI in Madrid.</p>
+      <p>On his previous portfolio he describes himself as a visual and motion designer who likes being part of a team and helping people grow. A line he published there, from Thomas J. Watson: “The way to succeed is to double your failure rate.”</p>
+      <p>At Amazon he led campaign assets — banners, landing pages, Kindle units and motion WakeScreens for Fire devices — and kept them inside strict, customer-centric guidelines. At British Airways he designs external B2B communications and looks after content, usability and an accessible feedback form on the Travel Partner Connect portal.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Tools</h2>
+  <div class="skill-group">
+    <h3>Design and video</h3>
+    <ul class="skills">
+      <li>Photoshop</li>
+      <li>Illustrator</li>
+      <li>Premiere Pro</li>
+      <li>After Effects</li>
+      <li>Figma</li>
+      <li>Sketch</li>
+      <li>PowerPoint</li>
+    </ul>
+  </div>
+  <div class="skill-group">
+    <h3>Content and communications</h3>
+    <ul class="skills">
+      <li>B2B communications</li>
+      <li>Brand consistency</li>
+      <li>Portal and CMS content</li>
+      <li>Accessibility standards</li>
+      <li>Stakeholder coordination</li>
+    </ul>
+  </div>
+  <div class="skill-group">
+    <h3>Ways of working</h3>
+    <ul class="skills">
+      <li>Workflow and process improvement</li>
+      <li>Mentoring and training</li>
+      <li>Cross-functional collaboration</li>
+      <li>SAP</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <article class="role">
+    <h3>B2B Communications Executive</h3>
+    <p class="meta">British Airways · Jun 2022 – Present · Bratislava</p>
+    <p>External B2B communications and trade materials, and content on the Travel Partner Connect portal, including an accessible feedback form built with the Adobe team and internal developers.</p>
+  </article>
+  <article class="role">
+    <h3>Visual Designer</h3>
+    <p class="meta">Amazon · 2019 – 2022 · Bratislava</p>
+    <p>Campaign banners, landing pages, Kindle units and motion WakeScreens for Fire devices, produced with Photoshop, Illustrator, After Effects, Sketch and Figma.</p>
+  </article>
+  <p><a class="btn" href="{{ '/experience/' | relative_url }}">Full experience</a></p>
+</section>

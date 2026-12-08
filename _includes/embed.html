@@ -1,0 +1,26 @@
+<div class="embed">
+  {% if include.youtube and include.youtube != "" %}
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ include.youtube }}"
+      title="{{ include.title }}"
+      allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+  {% elsif include.vimeo and include.vimeo != "" %}
+    <iframe
+      src="https://player.vimeo.com/video/{{ include.vimeo }}"
+      title="{{ include.title }}"
+      allow="fullscreen; picture-in-picture"
+      allowfullscreen></iframe>
+  {% elsif include.mp4 and include.mp4 != "" %}
+    <video controls playsinline preload="metadata"{% if include.poster and include.poster != "" %} poster="{{ include.poster | relative_url }}"{% endif %}>
+      <source src="{{ include.mp4 | relative_url }}" type="video/mp4">
+      {% if include.webm and include.webm != "" %}
+        <source src="{{ include.webm | relative_url }}" type="video/webm">
+      {% endif %}
+    </video>
+  {% else %}
+    <div class="media-slot">
+      <p>Content coming</p>
+    </div>
+  {% endif %}
+</div>
