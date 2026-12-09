@@ -10,15 +10,7 @@ description: Visual & Motion Designer. Pixels with purpose.
     <a class="btn" href="{{ '/experience/#cv' | relative_url }}">CV</a>
     <a class="btn" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
   </div>
-  <figure class="reel">
-    <div class="reel-frame">
-      <img class="reel-poster" src="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}" alt="Illustrated loop of a designer working at a desk. The motion plays on larger screens.">
-      <video class="reel-video" muted loop playsinline autoplay poster="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}">
-        <source src="{{ '/assets/video/reel/hero.mp4' | relative_url }}" type="video/mp4">
-      </video>
-    </div>
-    <figcaption>Loop from the previous portfolio. On a phone, and when reduced motion is on, it stays as a still. Amazon motion is on the <a href="{{ '/motion/' | relative_url }}">Motion</a> page.</figcaption>
-  </figure>
+  {% include reel.html %}
 </section>
 
 <section>

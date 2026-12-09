@@ -41,4 +41,6 @@ Do not commit a CV that still has placeholder contact fields. When a public PDF 
 
 ## Amazon files
 
-Images and videos under `assets/images/amazon/` and `assets/video/amazon/` come from the previous public portfolio at [ivanhurtadosk.wixsite.com/my-site](https://ivanhurtadosk.wixsite.com/my-site). The homepage loop is `assets/video/reel/hero.mp4`, converted from the Wix hero GIF.
+Images and videos under `assets/images/amazon/` and `assets/video/amazon/` come from the previous public portfolio at [ivanhurtadosk.wixsite.com/my-site](https://ivanhurtadosk.wixsite.com/my-site).
+
+The homepage reel is off until `reel` in `_config.yml` is an mp4 path, for example `/assets/video/reel/showreel.mp4`. While that value is blank, Home and Motion render no player, frame, or poster.

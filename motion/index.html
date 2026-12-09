@@ -5,23 +5,16 @@ description: Motion reel and Amazon Fire device clips by Ivan Hurtado Barón.
 ---
 <header class="page-intro">
   <h1 class="page-title">Motion</h1>
-  <p class="lede">The reel is the loop from the previous homepage. The clips are the motion files published with the Amazon projects. A YouTube, Vimeo or mp4 slot is ready for anything still to come.</p>
+  <p class="lede">Clips published with the Amazon projects. A YouTube, Vimeo or mp4 slot is ready for anything still to come.</p>
 </header>
 
+{% assign reel_src = site.reel | default: "" | strip %}
+{% if reel_src != "" %}
 <section>
   <h2>Reel</h2>
-  <figure class="reel">
-    <div class="reel-frame">
-      <img class="reel-poster" src="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}" alt="Illustrated loop of a designer working at a desk. The motion plays on larger screens.">
-      <video class="reel-video" muted loop playsinline autoplay poster="{{ '/assets/video/reel/hero-poster.jpg' | relative_url }}">
-        <source src="{{ '/assets/video/reel/hero.mp4' | relative_url }}" type="video/mp4">
-      </video>
-    </div>
-    <figcaption>Published alt text: “A designer working tirelessly.” The Wix homepage does not give this loop a client brief. It is hidden as motion on small screens and when reduced motion is requested. A poster stays in its place.</figcaption>
-  </figure>
-  <p><strong>Role.</strong> Personal portfolio piece. Not tied to a client on that page.</p>
-  <p><strong>Tools.</strong> Not stated.</p>
+  {% include reel.html %}
 </section>
+{% endif %}
 
 <section>
   <h2>Clips</h2>

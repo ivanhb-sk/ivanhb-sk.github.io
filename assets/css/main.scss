@@ -252,7 +252,7 @@ main {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
-    margin: 0 0 1.5rem;
+    margin: 0;
 }
 
 .btn {
@@ -282,29 +282,16 @@ html[data-theme="dark"] .btn:hover {
 }
 
 .reel {
-    margin: 0;
+    margin: 1.5rem 0 0;
     max-width: 52rem;
 }
 
-.reel-frame {
-    position: relative;
-    background: var(--navy);
-    border: 2px solid var(--border);
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-}
-
-.reel-poster,
 .reel-video {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
-    background: var(--navy);
-}
-
-.reel-poster {
-    display: none;
+    height: auto;
+    background: transparent;
+    border: 0;
 }
 
 .reel figcaption,
@@ -741,14 +728,6 @@ html[data-theme="dark"] .project-card:focus-visible {
 }
 
 @media (max-width: 700px) {
-    .reel-video {
-        display: none;
-    }
-
-    .reel-poster {
-        display: block;
-    }
-
     .uc-table thead {
         position: absolute;
         width: 1px;
@@ -791,13 +770,5 @@ html[data-theme="dark"] .project-card:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
-    }
-
-    .reel-video {
-        display: none;
-    }
-
-    .reel-poster {
-        display: block;
     }
 }

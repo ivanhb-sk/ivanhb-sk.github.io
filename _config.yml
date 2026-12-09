@@ -29,3 +29,7 @@ author:
   name: Ivan Hurtado Barón
   location: Bratislava, Slovakia
   linkedin: https://www.linkedin.com/in/ivanhurba/
+
+# Homepage and Motion reel. Set to an mp4 path when the file exists, for example
+# /assets/video/reel/showreel.mp4. Leave blank and nothing is rendered.
+reel: ""
