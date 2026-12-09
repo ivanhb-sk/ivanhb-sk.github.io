@@ -1,0 +1,8 @@
+{% assign reel_src = site.reel | default: "" | strip %}
+{% if reel_src != "" %}
+<figure class="reel">
+  <video class="reel-video" muted loop playsinline autoplay preload="metadata">
+    <source src="{{ reel_src | relative_url }}" type="video/mp4">
+  </video>
+</figure>
+{% endif %}

@@ -1,0 +1,93 @@
+---
+layout: default
+title: Acreditación
+lang: es
+description: Unidades de competencia ARG219_3 y ARG730_3, con los casos que las evidencian.
+---
+<header class="page-intro">
+  <h1 class="page-title">Acreditación</h1>
+  <p class="lede">Ivan Hurtado Barón es diseñador visual y de motion, afincado en Bratislava. En British Airways, desde junio de 2022, diseña comunicaciones B2B y mantiene el portal Travel Partner Connect. Antes, en Amazon (2019–2022), diseñó banners, landing pages, unidades Kindle y WakeScreens en movimiento para dispositivos Fire. Español nativo e inglés de trabajo. Estudió en la Escuela Universitaria TAI de Madrid y procede de una familia de fotógrafos.</p>
+  <p>Cada unidad enlaza con los casos que la documentan. Si todavía no hay un caso, la celda queda en pendiente.</p>
+</header>
+
+{% for qual in site.data.competences %}
+  {% if qual.priority == "primary" %}
+    <section>
+      <h2>{{ qual.code }}</h2>
+      <p>{{ qual.title }}</p>
+      <div class="uc-table-wrap">
+        <table class="uc-table">
+          <caption class="sr-only">{{ qual.code }} · {{ qual.title }}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Unidad de competencia</th>
+              <th scope="col">Casos</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for unit in qual.units %}
+              <tr>
+                <td data-label="Código">{{ unit.code }}</td>
+                <td data-label="Unidad de competencia">{{ unit.title }}</td>
+                <td data-label="Casos">
+                  {% assign found = false %}
+                  {% assign projects = site.projects | sort: "order" %}
+                  {% for project in projects %}
+                    {% if project.ucs contains unit.code %}
+                      {% if found %}<br>{% endif %}
+                      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+                      {% assign found = true %}
+                    {% endif %}
+                  {% endfor %}
+                  {% unless found %}<span class="pending">pendiente</span>{% endunless %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {% endif %}
+{% endfor %}
+
+<section>
+  <h2>Otras cualificaciones</h2>
+  <p>IMS295_3 y COM707_3 quedan como apoyo. Solo se enlaza un caso cuando el trabajo publicado cubre esa unidad.</p>
+  {% for qual in site.data.competences %}
+    {% if qual.priority == "secondary" %}
+      <div class="uc-table-wrap">
+        <table class="uc-table">
+          <caption class="sr-only">{{ qual.code }} · {{ qual.title }}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Código</th>
+              <th scope="col">Unidad de competencia</th>
+              <th scope="col">Casos</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for unit in qual.units %}
+              <tr>
+                <td data-label="Código">{{ unit.code }}</td>
+                <td data-label="Unidad de competencia">{{ unit.title }}</td>
+                <td data-label="Casos">
+                  {% assign found = false %}
+                  {% assign projects = site.projects | sort: "order" %}
+                  {% for project in projects %}
+                    {% if project.ucs contains unit.code %}
+                      {% if found %}<br>{% endif %}
+                      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+                      {% assign found = true %}
+                    {% endif %}
+                  {% endfor %}
+                  {% unless found %}<span class="pending">pendiente</span>{% endunless %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  {% endfor %}
+</section>

@@ -1,0 +1,43 @@
+---
+layout: default
+title: Motion
+description: Motion reel and Amazon Fire device clips by Ivan Hurtado Barón.
+---
+<header class="page-intro">
+  <h1 class="page-title">Motion</h1>
+  <p class="lede">Clips published with the Amazon projects. A YouTube, Vimeo or mp4 slot is ready for anything still to come.</p>
+</header>
+
+{% assign reel_src = site.reel | default: "" | strip %}
+{% if reel_src != "" %}
+<section>
+  <h2>Reel</h2>
+  {% include reel.html %}
+</section>
+{% endif %}
+
+<section>
+  <h2>Clips</h2>
+  {% for clip in site.data.clips %}
+    <article class="clip">
+      <h3>{{ clip.title }}</h3>
+      {% if clip.client != "" %}
+        <p class="meta">{{ clip.client }}{% if clip.year != "" %} · {{ clip.year }}{% endif %}</p>
+      {% endif %}
+      <p><strong>Brief.</strong> {{ clip.brief }}</p>
+      <p><strong>Role.</strong> {{ clip.role }}</p>
+      <p><strong>Tools.</strong>
+        {% if clip.tools and clip.tools.size > 0 %}
+          {{ clip.tools | join: ", " }}.
+          {% if clip.tools_note %} {{ clip.tools_note }}{% endif %}
+        {% else %}
+          Content coming.
+        {% endif %}
+      </p>
+      {% include embed.html youtube=clip.youtube vimeo=clip.vimeo mp4=clip.mp4 poster=clip.poster title=clip.title %}
+      {% if clip.case != "" %}
+        <p><a href="{{ clip.case | relative_url }}">Case study</a></p>
+      {% endif %}
+    </article>
+  {% endfor %}
+</section>

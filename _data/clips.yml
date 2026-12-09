@@ -1,0 +1,60 @@
+- title: 7 Days of Samsung — landing page motion
+  client: Samsung
+  year: "2019–2022"
+  brief: Motion of the Pan-EU “7 Days of Samsung” landing page on a laptop and a phone. On the project page he describes video header banners, GIF traffic drivers and motion hero banners for the landing pages.
+  role: Visual Designer at Amazon. He collaborated with his creative director, designed the landing page and animations, and was the design contact for the client.
+  tools:
+    - After Effects
+    - Photoshop
+    - Illustrator
+    - Sketch
+    - Figma
+  tools_note: Named in the CV for Amazon content production. The Wix page does not assign a tool to this file.
+  mp4: /assets/video/amazon/samsung/landing.mp4
+  poster: /assets/video/amazon/samsung/landing-poster.jpg
+  case: /projects/amazon-online-retail/
+
+- title: 7 Days of Samsung — Fire tablet
+  client: Samsung
+  year: "2019–2022"
+  brief: Fire tablet motion ad for “7 Days of Samsung”, shown on portrait and landscape lock screens. The project page says he created Fire tablet motion ads as part of the campaign.
+  role: Visual Designer at Amazon. He designed the motion and supervised localised static units made with the design team.
+  tools:
+    - After Effects
+    - Photoshop
+    - Illustrator
+    - Sketch
+    - Figma
+  tools_note: Named in the CV for Amazon content production. The Wix page does not assign a tool to this file.
+  mp4: /assets/video/amazon/samsung/fire-tablet.mp4
+  poster: /assets/video/amazon/samsung/fire-tablet-poster.jpg
+  case: /projects/amazon-fire-wakescreens/
+
+- title: Dataverse — bingo WakeScreen
+  client: Dataverse
+  year: "2019–2022"
+  brief: Animated WakeScreen for a bingo game in the Dataverse app. The client supplied the illustration and the look of the game. He animated bingo balls that stop, release a puff of smoke and reveal a character, then a star field.
+  role: Visual Designer at Amazon. He designed the animation inside Fire tablet limits and a short timeframe, and adjusted part of the supplied illustration for Amazon policy.
+  tools:
+    - After Effects
+    - Photoshop
+    - Illustrator
+    - Sketch
+    - Figma
+  tools_note: Named in the CV for Amazon content production. The Wix page does not assign a tool to this file.
+  mp4: /assets/video/amazon/dataverse/wakescreen.mp4
+  poster: /assets/video/amazon/dataverse/wakescreen-poster.jpg
+  case: /projects/amazon-fire-wakescreens/
+
+- title: Further clips
+  client: ""
+  year: ""
+  brief: Content coming. Add a YouTube or Vimeo id, or an mp4, in _data/clips.yml.
+  role: Content coming.
+  tools: []
+  tools_note: ""
+  mp4: ""
+  poster: ""
+  youtube: ""
+  vimeo: ""
+  case: ""
